@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI-C – Riconoscere l'AI</title>
+  <meta name="description" content="Progetto del corso Fondamenti di Human-Computer Interaction, Politecnico di Milano: educazione e consapevolezza per riconoscere i contenuti generati dall'AI.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="80" tabindex="0">
+
+  <!-- ============ NAVBAR ============ -->
+  <nav id="navbar" class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">AI</span>
+        <span>AI-C</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Apri il menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#progetto">Progetto</a></li>
+          <li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+          <li class="nav-item"><a class="nav-link" href="#percorso">Percorso</a></li>
+          <li class="nav-item"><a class="nav-link" href="#compito1">Compito 1</a></li>
+          <li class="nav-item"><a class="nav-link" href="#prossimi">Prossimi compiti</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header id="top" class="hero">
+    <div class="container">
+      <p class="eyebrow">Fondamenti di Human-Computer Interaction · Politecnico di Milano · a.a. 2026/27</p>
+      <h1>Riconoscere i contenuti generati dall'AI</h1>
+      <p class="lead">Educazione e consapevolezza: aiutare le persone a farsi le domande giuste prima di condividere, invece di decidere al posto loro cosa è vero.</p>
+      <div class="hero-actions">
+        <a href="#progetto" class="btn btn-primary btn-lg">Il progetto</a>
+        <a href="#compito1" class="btn btn-outline-primary btn-lg">Needfinding in corso</a>
+      </div>
+      <p class="hero-meta">Tema del corso: <strong>Vivere con l'AI</strong> · Area: Informazione, disinformazione e truffe</p>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ PROGETTO (Compito 0) ============ -->
+    <section id="progetto" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="tag">Compito 0</span>
+          <h2>Il progetto</h2>
+          <p class="section-intro">La proposta iniziale, revisionata in accordo con la Prof.ssa Matera per chiarire la finalità educativa ed evitare di ipotizzare soluzioni a priori.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <article class="card-block h-100">
+              <div class="icon-circle"><i class="bi bi-exclamation-circle"></i></div>
+              <h3>Problema</h3>
+              <p>Oggi chiunque può creare in pochi secondi immagini, video, audio e testi realistici, che girano su social e app di messaggistica senza che si capisca da dove arrivino. I segnali che usavamo per accorgercene, come l'italiano sbagliato o le foto palesemente finte, non ci sono più.</p>
+              <p>Molte persone si sentono ancora capaci di riconoscere un contenuto falso, mentre in realtà ci azzeccano poco più che a caso: è proprio quella sicurezza a far condividere. Il contenuto arriva così a familiari e amici, che lo danno per buono perché glielo ha mandato una persona di cui si fidano.</p>
+            </article>
+          </div>
+          <div class="col-lg-6">
+            <article class="card-block h-100">
+              <div class="icon-circle"><i class="bi bi-people"></i></div>
+              <h3>Utenti target</h3>
+              <p>Persone dai 50 anni in su che usano tutti i giorni social e messaggistica per informarsi e condividere contenuti, e che non hanno mai provato strumenti di AI generativa. L'età è un'ipotesi da verificare: quello che conta potrebbe essere non aver mai visto come questi contenuti vengono prodotti.</p>
+              <p>Consideriamo anche i <strong>figli adulti</strong>, che già oggi fanno da assistenza tecnica ai genitori e di solito sono i primi ad accorgersi quando in famiglia gira qualcosa di falso.</p>
+            </article>
+          </div>
+          <div class="col-12">
+            <article class="card-block mission">
+              <div class="icon-circle"><i class="bi bi-compass"></i></div>
+              <h3>Missione</h3>
+              <p class="mb-0">Educare le persone a riconoscere i contenuti creati con l'AI e ad avere un approccio più cauto prima di condividerli. L'obiettivo non è uno strumento che decida al posto loro cosa è vero e cosa è falso, ma aiutarle a sviluppare il proprio senso critico: capire a grandi linee come funziona l'AI, farsi le domande giuste davanti a qualcosa di sospetto, adottare abitudini semplici di verifica.</p>
+            </article>
+          </div>
+        </div>
+
+        <h3 class="sub-head">Rischi e tensioni iniziali</h3>
+        <div class="row g-3 risks">
+          <div class="col-md-6 col-lg-4"><div class="risk"><span class="risk-n">1</span><p>Riconoscere un contenuto generato è difficile anche per gli esperti: uno strumento che dà giudizi sbaglierà, e sbagliare costa caro in entrambe le direzioni.</p></div></div>
+          <div class="col-md-6 col-lg-4"><div class="risk"><span class="risk-n">2</span><p>Se lo strumento dà verdetti, la gente si fida di quelli e smette di ragionare: lo stesso problema di partenza.</p></div></div>
+          <div class="col-md-6 col-lg-4"><div class="risk"><span class="risk-n">3</span><p>Troppi allarmi portano a non fidarsi più di niente, comprese le fonti serie.</p></div></div>
+          <div class="col-md-6 col-lg-4"><div class="risk"><span class="risk-n">4</span><p>I segnali visivi funzionano finché i modelli non migliorano: servono strategie che non invecchiano, come verificare chi ha pubblicato per primo un contenuto.</p></div></div>
+          <div class="col-md-6 col-lg-4"><div class="risk"><span class="risk-n">5</span><p>Se sono i figli a proporlo ai genitori rischia di sembrare un esame, e nessuno vuole essere quello messo alla prova.</p></div></div>
+          <div class="col-md-6 col-lg-4"><div class="risk"><span class="risk-n">6</span><p>Analizzare foto e messaggi ricevuti vuol dire toccare conversazioni private e contenuti di altre persone.</p></div></div>
+        </div>
+
+        <figure class="feedback">
+          <blockquote>«La nuova formulazione è ben posta e ben circostanziata. Avete messo meglio a fuoco il problema da affrontare. Ci convince molto il focus specifico su "educazione" e l'obiettivo di creare un pensiero critico.»</blockquote>
+          <figcaption>Feedback dei docenti sul Compito 0</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ TEAM ============ -->
+    <section id="team" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Il team</h2>
+          <p class="section-intro">Il gruppo AI-C: cinque studenti del corso di Fondamenti di HCI.</p>
+        </div>
+        <!-- MODIFICA: aggiungete sotto ogni nome un <p> con ruolo o contributo, e se volete una foto in img/ -->
+        <div class="row g-4 team">
+          <div class="col-6 col-md-4 col-lg"><div class="member"><div class="avatar">DB</div><h3>Davide Belmuso</h3></div></div>
+          <div class="col-6 col-md-4 col-lg"><div class="member"><div class="avatar">VK</div><h3>Vadym Kitsul</h3></div></div>
+          <div class="col-6 col-md-4 col-lg"><div class="member"><div class="avatar">FV</div><h3>Federico Vargas</h3></div></div>
+          <div class="col-6 col-md-6 col-lg"><div class="member"><div class="avatar">AM</div><h3>Andrea Markvukaj</h3></div></div>
+          <div class="col-12 col-md-6 col-lg"><div class="member"><div class="avatar">GR</div><h3>Giorgio Rossi</h3></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PERCORSO ============ -->
+    <section id="percorso" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Il percorso</h2>
+          <p class="section-intro">Il progetto segue un processo iterativo e centrato sulle persone, in sei consegne.</p>
+        </div>
+        <!-- MODIFICA: aggiornate lo stato (done / current / todo) a ogni consegna -->
+        <ol class="timeline">
+          <li class="done"><span class="t-step">0</span><div><h3>Gruppo e tema</h3><p>Proposta di problema, utenti, missione e rischi.</p><span class="status">Consegnato</span></div></li>
+          <li class="current"><span class="t-step">1</span><div><h3>Needfinding e sintesi</h3><p>Questionari, interviste, analisi tematica.</p><span class="status">In corso</span></div></li>
+          <li class="todo"><span class="t-step">2</span><div><h3>Revisione e focalizzazione</h3><p>Nuove indagini, bisogni, personas e scenari.</p><span class="status">Da fare</span></div></li>
+          <li class="todo"><span class="t-step">3</span><div><h3>Prototipo low-fidelity</h3><p>Task analysis, wireframe, primi test.</p><span class="status">Da fare</span></div></li>
+          <li class="todo"><span class="t-step">4</span><div><h3>Prototipo medium-fidelity</h3><p>Raffinamento e prototipo interattivo.</p><span class="status">Da fare</span></div></li>
+          <li class="todo"><span class="t-step">5</span><div><h3>Valutazione euristica</h3><p>Sul prototipo di un altro gruppo.</p><span class="status">Da fare</span></div></li>
+          <li class="todo"><span class="t-step">6</span><div><h3>User testing e report finale</h3><p>Test con utenti e ultime iterazioni.</p><span class="status">Da fare</span></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ COMPITO 1 ============ -->
+    <section id="compito1" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="tag tag-live">Compito 1 · in corso</span>
+          <h2>Needfinding e sintesi dei risultati</h2>
+          <p class="section-intro">Il needfinding parte dai <strong>figli adulti</strong> che fanno da assistenza tecnica ai genitori. Sono loro gli intervistati principali e compilano il primo questionario; poi passano un breve quiz a un genitore, che risponde da solo. Così raccogliamo dati anche sui genitori e confrontiamo quello che i figli pensano di loro con quello che fanno davvero.</p>
+        </div>
+
+        <!-- Domande di ricerca -->
+        <h3 class="sub-head">Domande di ricerca</h3>
+        <div class="table-responsive">
+          <table class="table research">
+            <thead><tr><th scope="col">#</th><th scope="col">Domanda</th><th scope="col">Ipotesi da mettere alla prova</th></tr></thead>
+            <tbody>
+              <tr><td>DR1</td><td>Quanto spesso ai figli arrivano dai genitori contenuti creati con l'AI, condivisi senza rendersene conto?</td><td>Succede spesso, soprattutto nei gruppi di famiglia</td></tr>
+              <tr><td>DR2</td><td>Cosa fanno i figli quando se ne accorgono, e cosa succede nella relazione?</td><td>Correggere crea tensione, quindi spesso si lascia perdere</td></tr>
+              <tr><td>DR3</td><td>Quanto i figli sanno riconoscere questi contenuti, e quanto credono che ci riescano i genitori?</td><td>Anche i figli si sopravvalutano, e sottovalutano i genitori</td></tr>
+              <tr><td>DR4</td><td>Come reagisce un genitore quando è il figlio a proporgli una prova?</td><td>Rischia di sembrare un esame</td></tr>
+              <tr><td>DR5</td><td>Cosa hanno già provato i figli per spiegare, e cosa ha funzionato?</td><td>Le spiegazioni sui dettagli visivi non restano</td></tr>
+              <tr><td>DR6</td><td>Fin dove un figlio è disposto a intervenire, e fin dove il genitore lo accetta?</td><td>Guardare i messaggi dei genitori è un confine</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Metodi -->
+        <h3 class="sub-head">Metodi</h3>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <div class="method">
+              <i class="bi bi-ui-checks"></i>
+              <h4>Questionario 1</h4>
+              <p>Per i figli: episodi in famiglia, reazioni, quiz e previsione sul genitore.</p>
+              <!-- MODIFICA: numero risposte -->
+              <p class="metric"><span>—</span> risposte</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="method">
+              <i class="bi bi-images"></i>
+              <h4>Questionario 2</h4>
+              <p>Il quiz "vero o creato con l'AI?" che i figli passano ai genitori.</p>
+              <p class="metric"><span>—</span> coppie</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="method">
+              <i class="bi bi-chat-square-text"></i>
+              <h4>Interviste</h4>
+              <p>Semi-strutturate con figli adulti, utenti lead e marginali.</p>
+              <p class="metric"><span>—</span> interviste</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="method">
+              <i class="bi bi-mortarboard"></i>
+              <h4>Esperti di dominio</h4>
+              <p>Un fact-checker e un formatore di corsi digitali per adulti.</p>
+              <p class="metric"><span>—</span> interviste</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Initial mapping -->
+        <h3 class="sub-head">Initial mapping</h3>
+        <!-- MODIFICA: esportate l'initial mapping da FigJam in img/initial-mapping.png e sostituite il placeholder con:
+             <img src="img/initial-mapping.png" class="img-fluid rounded" alt="Initial mapping: utenti, obiettivi intermedi e obiettivo finale"> -->
+        <div class="placeholder-box">
+          <i class="bi bi-diagram-3"></i>
+          <p>Qui andrà l'initial mapping esportato da FigJam.</p>
+        </div>
+
+        <!-- Partecipanti -->
+        <h3 class="sub-head">Partecipanti</h3>
+        <div class="table-responsive">
+          <table class="table">
+            <thead><tr><th scope="col">Codice</th><th scope="col">Tipo di utente</th><th scope="col">Età</th><th scope="col">Familiare che aiuta</th><th scope="col">Quiz al genitore</th></tr></thead>
+            <tbody>
+              <!-- MODIFICA: una riga per partecipante, senza nomi -->
+              <tr class="muted-row"><td>P1</td><td>Figlio adulto</td><td>—</td><td>—</td><td>—</td></tr>
+              <tr class="muted-row"><td>P2</td><td>Figlio adulto</td><td>—</td><td>—</td><td>—</td></tr>
+              <tr class="muted-row"><td>E1</td><td>Esperto (fact-checker)</td><td>—</td><td>—</td><td>—</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Risultati -->
+        <h3 class="sub-head">Risultati</h3>
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <div class="placeholder-box tall">
+              <i class="bi bi-bar-chart"></i>
+              <p>Sicurezza dichiarata contro punteggio reale al quiz, per figli e genitori.</p>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="placeholder-box tall">
+              <i class="bi bi-arrow-left-right"></i>
+              <p>Previsione del figlio contro risultato reale del genitore.</p>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="sub-head">Temi emersi dall'analisi tematica</h3>
+        <!-- MODIFICA: un blocco per tema, con 1–2 citazioni -->
+        <div class="theme">
+          <h4>Tema 1 — da definire</h4>
+          <p>Descrizione del tema, costruita dai codici delle interviste.</p>
+          <blockquote>«Citazione di un partecipante» <cite>— P_</cite></blockquote>
+        </div>
+
+        <h3 class="sub-head">Bisogni</h3>
+        <ul class="needs">
+          <!-- MODIFICA -->
+          <li>Bisogno 1 — da definire dopo l'analisi</li>
+        </ul>
+
+        <h3 class="sub-head">Materiali</h3>
+        <!-- MODIFICA: link ai PDF in una cartella docs/ del repository -->
+        <ul class="materials">
+          <li><i class="bi bi-file-earmark-text"></i> Questionario 1 e Questionario 2 (PDF)</li>
+          <li><i class="bi bi-file-earmark-text"></i> Guide di intervista (PDF)</li>
+          <li><i class="bi bi-file-earmark-text"></i> Modulo di consenso (PDF)</li>
+          <li><i class="bi bi-file-earmark-spreadsheet"></i> Tabella dei codici dell'analisi tematica</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PROSSIMI COMPITI ============ -->
+    <section id="prossimi" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Prossimi compiti</h2>
+          <p class="section-intro">Ogni consegna avrà qui la sua sezione, con processo, procedure e risultati.</p>
+        </div>
+        <div class="accordion" id="nextTasks">
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c2">Compito 2 — Revisione e focalizzazione</button></h3>
+            <div id="c2" class="accordion-collapse collapse" data-bs-parent="#nextTasks"><div class="accordion-body">In arrivo.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c3">Compito 3 — Prototipo low-fidelity</button></h3>
+            <div id="c3" class="accordion-collapse collapse" data-bs-parent="#nextTasks"><div class="accordion-body">In arrivo.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c4">Compito 4 — Prototipo medium-fidelity</button></h3>
+            <div id="c4" class="accordion-collapse collapse" data-bs-parent="#nextTasks"><div class="accordion-body">In arrivo.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c5">Compito 5 — Valutazione euristica</button></h3>
+            <div id="c5" class="accordion-collapse collapse" data-bs-parent="#nextTasks"><div class="accordion-body">In arrivo.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c6">Compito 6 — User testing e report finale</button></h3>
+            <div id="c6" class="accordion-collapse collapse" data-bs-parent="#nextTasks"><div class="accordion-body">In arrivo.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p><strong>AI-C</strong> · Fondamenti di Human-Computer Interaction · Politecnico di Milano · a.a. 2026/27</p>
+      <p>Docenti: Prof.ssa Maristella Matera, Ludovica Piro · <a href="https://hintlab.polimi.it/">HINT Lab</a></p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
