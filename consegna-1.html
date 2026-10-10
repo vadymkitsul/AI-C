@@ -2,170 +2,156 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Consegna 1 – AI-C</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F5F6F3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0E1211" media="(prefers-color-scheme: dark)">
+  <title>Consegna 1: AI-C</title>
   <meta name="description" content="Consegna 1 del progetto AI-C: needfinding e sintesi dei risultati, corso di Fondamenti di Human-Computer Interaction, Politecnico di Milano.">
   <script>document.documentElement.classList.add('js');</script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-  <link href="css/style.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/phosphor.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="80" tabindex="0">
+<body>
+  <a class="skip-link" href="#main">Vai al contenuto</a>
 
-  <!-- ============ NAVBAR ============ -->
-  <nav id="navbar" class="navbar navbar-expand-lg fixed-top">
-    <div class="container">
-      <a class="navbar-brand" href="index.html">
-        <span class="brand-mark" aria-hidden="true">AI</span>
-        <span>AI-C</span>
-      </a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Apri il menu">
-        <span class="navbar-toggler-icon"></span>
+  <!-- ============ NAVIGAZIONE ============ -->
+  <header class="site-nav" id="navbar">
+    <div class="wrap">
+      <a class="brand" href="index.html">AI-C</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Apri il menu">
+        <i class="ph ph-list" aria-hidden="true"></i>
       </button>
-      <div class="collapse navbar-collapse" id="menu">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="#presentazione">Presentazione</a></li>
-          <li class="nav-item"><a class="nav-link" href="#domande">Domande</a></li>
-          <li class="nav-item"><a class="nav-link" href="#metodi">Metodi</a></li>
-          <li class="nav-item"><a class="nav-link" href="#risultati">Risultati</a></li>
-          <li class="nav-item"><a class="nav-link" href="#materiali">Materiali</a></li>
-          <li class="nav-item"><a class="nav-link" href="index.html#consegne">Tutte le consegne</a></li>
+      <nav class="nav-panel" id="menu" aria-label="Sezioni della pagina">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#presentazione">Presentazione</a></li>
+          <li><a class="nav-link" href="#domande">Domande</a></li>
+          <li><a class="nav-link" href="#metodi">Metodi</a></li>
+          <li><a class="nav-link" href="#risultati">Risultati</a></li>
+          <li><a class="nav-link" href="#materiali">Materiali</a></li>
+          <li><a class="nav-link" href="index.html#consegne">Tutte le consegne</a></li>
         </ul>
-      </div>
-    </div>
-  </nav>
-
-  <!-- ============ HERO ============ -->
-  <header id="top" class="hero">
-    <div class="container">
-      <nav aria-label="breadcrumb" class="reveal-hero" style="--d:0s">
-        <ol class="breadcrumb">
-          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-          <li class="breadcrumb-item"><a href="index.html#consegne">Consegne</a></li>
-          <li class="breadcrumb-item active" aria-current="page">Consegna 1</li>
-        </ol>
       </nav>
-      <span class="tag tag-live reveal-hero" style="--d:.05s">Consegna 1 · in corso</span>
-      <h1 class="reveal-hero" style="--d:.1s">Needfinding e sintesi dei risultati</h1>
-      <p class="lead reveal-hero" style="--d:.2s">Il needfinding parte dai <strong>figli adulti</strong> che fanno da assistenza tecnica ai genitori. Sono loro gli intervistati principali e compilano il primo questionario; poi passano un breve quiz a un genitore, che risponde da solo. Così raccogliamo dati anche sui genitori e confrontiamo quello che i figli pensano di loro con quello che fanno davvero.</p>
-      <div class="hero-actions reveal-hero" style="--d:.3s">
-        <a href="#presentazione" class="btn btn-primary btn-lg">Vai alla presentazione</a>
-        <a href="index.html#consegne" class="btn btn-outline-primary btn-lg">Tutte le consegne</a>
-      </div>
     </div>
   </header>
 
-  <main>
+  <!-- ============ INTESTAZIONE ============ -->
+  <header class="hero hero-page" id="top">
+    <div class="wrap">
+      <nav aria-label="Percorso di navigazione" class="crumbs-wrap">
+        <ol class="crumbs">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#consegne">Consegne</a></li>
+          <li aria-current="page">Consegna 1</li>
+        </ol>
+      </nav>
+      <p class="eyebrow" data-reveal style="--d:.05s">Consegna 1, in corso</p>
+      <h1 class="hero-title" data-reveal style="--d:.1s">Needfinding e sintesi dei risultati</h1>
+      <p class="hero-lede" data-reveal style="--d:.16s">Il needfinding parte dai figli adulti e raccoglie dati anche sui loro genitori.</p>
+    </div>
+  </header>
+
+  <main id="main">
 
     <!-- ============ PRESENTAZIONE ============ -->
     <section id="presentazione" class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <h2>Presentazione</h2>
-          <p class="section-intro">La presentazione della Consegna 1 è in lavorazione e sarà completata entro la consegna.</p>
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <h2 class="section-title">Presentazione</h2>
+          <p class="section-lede">La presentazione della Consegna 1 è in lavorazione e sarà completata entro la consegna.</p>
         </div>
         <!-- Canva non permette di incorporare il link di visualizzazione in una pagina esterna (X-Frame-Options: SAMEORIGIN),
              quindi la presentazione si apre in una nuova scheda. Per incorporarla, usate Canva > Condividi > Incorpora
              e sostituite il pulsante con il codice iframe fornito da Canva. -->
-        <article class="card-block slides-card reveal">
-          <div class="icon-circle"><i class="bi bi-easel"></i></div>
-          <div>
-            <h3>Presentazione della Consegna 1</h3>
-            <p class="mb-3">Si apre su Canva in una nuova scheda.</p>
-            <a href="https://www.canva.com/d/T2O57sNtT_sPrbL" class="btn btn-primary" target="_blank" rel="noopener">Apri la presentazione <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+        <div class="deliverable" data-reveal>
+          <div class="deliverable-main">
+            <i class="ph ph-presentation-chart" aria-hidden="true"></i>
+            <div>
+              <h3>Presentazione della Consegna 1</h3>
+              <p>Si apre su Canva in una nuova scheda.</p>
+            </div>
           </div>
-        </article>
+          <a class="cta" href="https://www.canva.com/d/T2O57sNtT_sPrbL" target="_blank" rel="noopener">Apri su Canva <i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
+        </div>
       </div>
     </section>
 
     <!-- ============ DOMANDE DI RICERCA ============ -->
-    <section id="domande" class="section section-alt">
-      <div class="container">
-        <div class="section-head reveal">
-          <h2>Domande di ricerca</h2>
-          <p class="section-intro">Le domande che guidano il needfinding e le ipotesi che vogliamo mettere alla prova.</p>
+    <section id="domande" class="section">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <h2 class="section-title">Domande di ricerca</h2>
+          <p class="section-lede">Le domande che guidano il needfinding e le ipotesi che vogliamo mettere alla prova.</p>
         </div>
-        <div class="table-responsive reveal">
-          <table class="table research">
-            <thead><tr><th scope="col">#</th><th scope="col">Domanda</th><th scope="col">Ipotesi da mettere alla prova</th></tr></thead>
-            <tbody>
-              <tr><td>DR1</td><td>Quanto spesso ai figli arrivano dai genitori contenuti creati con l'AI, condivisi senza rendersene conto?</td><td>Succede spesso, soprattutto nei gruppi di famiglia</td></tr>
-              <tr><td>DR2</td><td>Cosa fanno i figli quando se ne accorgono, e cosa succede nella relazione?</td><td>Correggere crea tensione, quindi spesso si lascia perdere</td></tr>
-              <tr><td>DR3</td><td>Quanto i figli sanno riconoscere questi contenuti, e quanto credono che ci riescano i genitori?</td><td>Anche i figli si sopravvalutano, e sottovalutano i genitori</td></tr>
-              <tr><td>DR4</td><td>Come reagisce un genitore quando è il figlio a proporgli una prova?</td><td>Rischia di sembrare un esame</td></tr>
-              <tr><td>DR5</td><td>Cosa hanno già provato i figli per spiegare, e cosa ha funzionato?</td><td>Le spiegazioni sui dettagli visivi non restano</td></tr>
-              <tr><td>DR6</td><td>Fin dove un figlio è disposto a intervenire, e fin dove il genitore lo accetta?</td><td>Guardare i messaggi dei genitori è un confine</td></tr>
-            </tbody>
-          </table>
+        <div class="rows-head" data-reveal>
+          <span>Codice</span><span>Domanda</span><span>Ipotesi da mettere alla prova</span>
         </div>
+        <ul class="rows">
+          <li data-reveal><span class="code">DR1</span><p class="q">Quanto spesso ai figli arrivano dai genitori contenuti creati con l'AI, condivisi senza rendersene conto?</p><p class="h">Succede spesso, soprattutto nei gruppi di famiglia</p></li>
+          <li data-reveal><span class="code">DR2</span><p class="q">Cosa fanno i figli quando se ne accorgono, e cosa succede nella relazione?</p><p class="h">Correggere crea tensione, quindi spesso si lascia perdere</p></li>
+          <li data-reveal><span class="code">DR3</span><p class="q">Quanto i figli sanno riconoscere questi contenuti, e quanto credono che ci riescano i genitori?</p><p class="h">Anche i figli si sopravvalutano, e sottovalutano i genitori</p></li>
+          <li data-reveal><span class="code">DR4</span><p class="q">Come reagisce un genitore quando è il figlio a proporgli una prova?</p><p class="h">Rischia di sembrare un esame</p></li>
+          <li data-reveal><span class="code">DR5</span><p class="q">Cosa hanno già provato i figli per spiegare, e cosa ha funzionato?</p><p class="h">Le spiegazioni sui dettagli visivi non restano</p></li>
+          <li data-reveal><span class="code">DR6</span><p class="q">Fin dove un figlio è disposto a intervenire, e fin dove il genitore lo accetta?</p><p class="h">Guardare i messaggi dei genitori è un confine</p></li>
+        </ul>
       </div>
     </section>
 
     <!-- ============ METODI ============ -->
     <section id="metodi" class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <h2>Metodi</h2>
-          <p class="section-intro">Questionari, interviste ed esperti di dominio.</p>
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <h2 class="section-title">Metodi</h2>
+          <p class="section-lede">Questionari, interviste ed esperti di dominio.</p>
+          <p class="prose">Il needfinding parte dai <strong>figli adulti</strong> che fanno da assistenza tecnica ai genitori. Sono loro gli intervistati principali e compilano il primo questionario; poi passano un breve quiz a un genitore, che risponde da solo. Così raccogliamo dati anche sui genitori e confrontiamo quello che i figli pensano di loro con quello che fanno davvero.</p>
         </div>
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-3 reveal">
-            <div class="method">
-              <i class="bi bi-ui-checks"></i>
-              <h4>Questionario 1</h4>
-              <p>Per i figli: episodi in famiglia, reazioni, quiz e previsione sul genitore.</p>
-              <!-- MODIFICA: numero risposte -->
-              <p class="metric"><span>—</span> risposte</p>
-            </div>
+        <div class="cells">
+          <div data-reveal>
+            <i class="ph ph-list-checks" aria-hidden="true"></i>
+            <h3>Questionario 1</h3>
+            <p>Per i figli: episodi in famiglia, reazioni, quiz e previsione sul genitore.</p>
+            <!-- MODIFICA: numero risposte -->
+            <p class="metric">n.d.<small>risposte</small></p>
           </div>
-          <div class="col-md-6 col-lg-3 reveal" style="--d:.05s">
-            <div class="method">
-              <i class="bi bi-images"></i>
-              <h4>Questionario 2</h4>
-              <p>Il quiz "vero o creato con l'AI?" che i figli passano ai genitori.</p>
-              <p class="metric"><span>—</span> coppie</p>
-            </div>
+          <div data-reveal style="--d:.05s">
+            <i class="ph ph-images" aria-hidden="true"></i>
+            <h3>Questionario 2</h3>
+            <p>Il quiz "vero o creato con l'AI?" che i figli passano ai genitori.</p>
+            <p class="metric">n.d.<small>coppie</small></p>
           </div>
-          <div class="col-md-6 col-lg-3 reveal" style="--d:.1s">
-            <div class="method">
-              <i class="bi bi-chat-square-text"></i>
-              <h4>Interviste</h4>
-              <p>Semi-strutturate con figli adulti, utenti lead e marginali.</p>
-              <p class="metric"><span>—</span> interviste</p>
-            </div>
+          <div data-reveal style="--d:.1s">
+            <i class="ph ph-chat-text" aria-hidden="true"></i>
+            <h3>Interviste</h3>
+            <p>Semi-strutturate con figli adulti, utenti lead e marginali.</p>
+            <p class="metric">n.d.<small>interviste</small></p>
           </div>
-          <div class="col-md-6 col-lg-3 reveal" style="--d:.15s">
-            <div class="method">
-              <i class="bi bi-mortarboard"></i>
-              <h4>Esperti di dominio</h4>
-              <p>Un fact-checker e un formatore di corsi digitali per adulti.</p>
-              <p class="metric"><span>—</span> interviste</p>
-            </div>
+          <div data-reveal style="--d:.15s">
+            <i class="ph ph-graduation-cap" aria-hidden="true"></i>
+            <h3>Esperti di dominio</h3>
+            <p>Un fact-checker e un formatore di corsi digitali per adulti.</p>
+            <p class="metric">n.d.<small>interviste</small></p>
           </div>
         </div>
 
         <!-- Initial mapping -->
-        <h3 class="sub-head reveal">Initial mapping</h3>
+        <h3 class="sub-title sub" data-reveal>Initial mapping</h3>
         <!-- MODIFICA: esportate l'initial mapping da FigJam in img/initial-mapping.png e sostituite il placeholder con:
              <img src="img/initial-mapping.png" class="img-fluid rounded" alt="Initial mapping: utenti, obiettivi intermedi e obiettivo finale"> -->
-        <div class="placeholder-box reveal">
-          <i class="bi bi-diagram-3"></i>
+        <div class="frame-empty" data-reveal>
+          <i class="ph ph-tree-structure" aria-hidden="true"></i>
           <p>Qui andrà l'initial mapping esportato da FigJam.</p>
         </div>
 
         <!-- Partecipanti -->
-        <h3 class="sub-head reveal">Partecipanti</h3>
-        <div class="table-responsive reveal">
-          <table class="table">
+        <h3 class="sub-title sub" data-reveal>Partecipanti</h3>
+        <div class="table-wrap" data-reveal>
+          <table class="data">
             <thead><tr><th scope="col">Codice</th><th scope="col">Tipo di utente</th><th scope="col">Età</th><th scope="col">Familiare che aiuta</th><th scope="col">Quiz al genitore</th></tr></thead>
             <tbody>
               <!-- MODIFICA: una riga per partecipante, senza nomi -->
-              <tr class="muted-row"><td>P1</td><td>Figlio adulto</td><td>—</td><td>—</td><td>—</td></tr>
-              <tr class="muted-row"><td>P2</td><td>Figlio adulto</td><td>—</td><td>—</td><td>—</td></tr>
-              <tr class="muted-row"><td>E1</td><td>Esperto (fact-checker)</td><td>—</td><td>—</td><td>—</td></tr>
+              <tr class="muted"><td>P1</td><td>Figlio adulto</td><td>n.d.</td><td>n.d.</td><td>n.d.</td></tr>
+              <tr class="muted"><td>P2</td><td>Figlio adulto</td><td>n.d.</td><td>n.d.</td><td>n.d.</td></tr>
+              <tr class="muted"><td>E1</td><td>Esperto (fact-checker)</td><td>n.d.</td><td>n.d.</td><td>n.d.</td></tr>
             </tbody>
           </table>
         </div>
@@ -173,56 +159,52 @@
     </section>
 
     <!-- ============ RISULTATI ============ -->
-    <section id="risultati" class="section section-alt">
-      <div class="container">
-        <div class="section-head reveal">
-          <h2>Risultati</h2>
-          <p class="section-intro">I risultati saranno aggiunti dopo l'analisi dei questionari e delle interviste.</p>
+    <section id="risultati" class="section">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <h2 class="section-title">Risultati</h2>
+          <p class="section-lede">I risultati saranno aggiunti dopo l'analisi dei questionari e delle interviste.</p>
         </div>
-        <div class="row g-4">
-          <div class="col-lg-6 reveal">
-            <div class="placeholder-box tall">
-              <i class="bi bi-bar-chart"></i>
-              <p>Sicurezza dichiarata contro punteggio reale al quiz, per figli e genitori.</p>
-            </div>
+        <div class="two-up">
+          <div class="frame-empty tall" data-reveal>
+            <i class="ph ph-chart-bar" aria-hidden="true"></i>
+            <p>Sicurezza dichiarata contro punteggio reale al quiz, per figli e genitori.</p>
           </div>
-          <div class="col-lg-6 reveal" style="--d:.1s">
-            <div class="placeholder-box tall">
-              <i class="bi bi-arrow-left-right"></i>
-              <p>Previsione del figlio contro risultato reale del genitore.</p>
-            </div>
+          <div class="frame-empty tall" data-reveal style="--d:.08s">
+            <i class="ph ph-arrows-left-right" aria-hidden="true"></i>
+            <p>Previsione del figlio contro risultato reale del genitore.</p>
           </div>
         </div>
 
-        <h3 class="sub-head reveal">Temi emersi dall'analisi tematica</h3>
-        <!-- MODIFICA: un blocco per tema, con 1–2 citazioni -->
-        <div class="theme reveal">
-          <h4>Tema 1 — da definire</h4>
+        <h3 class="sub-title sub" data-reveal>Temi emersi dall'analisi tematica</h3>
+        <!-- MODIFICA: un blocco per tema, con 1-2 citazioni -->
+        <article class="theme" data-reveal>
+          <h4>Tema 1: da definire</h4>
           <p>Descrizione del tema, costruita dai codici delle interviste.</p>
-          <blockquote>«Citazione di un partecipante» <cite>— P_</cite></blockquote>
-        </div>
+          <blockquote>«Citazione di un partecipante»<cite>Partecipante P_</cite></blockquote>
+        </article>
 
-        <h3 class="sub-head reveal">Bisogni</h3>
-        <ul class="needs reveal">
-          <!-- MODIFICA -->
-          <li>Bisogno 1 — da definire dopo l'analisi</li>
+        <h3 class="sub-title sub" data-reveal>Bisogni</h3>
+        <!-- MODIFICA -->
+        <ul class="needs" data-reveal>
+          <li>Bisogno 1: da definire dopo l'analisi</li>
         </ul>
       </div>
     </section>
 
     <!-- ============ MATERIALI ============ -->
     <section id="materiali" class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <h2>Materiali</h2>
-          <p class="section-intro">Documenti usati nel needfinding.</p>
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <h2 class="section-title">Materiali</h2>
+          <p class="section-lede">Documenti usati nel needfinding.</p>
         </div>
         <!-- MODIFICA: link ai PDF in una cartella docs/ del repository -->
-        <ul class="materials reveal">
-          <li><i class="bi bi-file-earmark-text"></i> Questionario 1 e Questionario 2 (PDF)</li>
-          <li><i class="bi bi-file-earmark-text"></i> Guide di intervista (PDF)</li>
-          <li><i class="bi bi-file-earmark-text"></i> Modulo di consenso (PDF)</li>
-          <li><i class="bi bi-file-earmark-spreadsheet"></i> Tabella dei codici dell'analisi tematica</li>
+        <ul class="files" data-reveal>
+          <li><i class="ph ph-file-text" aria-hidden="true"></i>Questionario 1 e Questionario 2 (PDF)</li>
+          <li><i class="ph ph-file-text" aria-hidden="true"></i>Guide di intervista (PDF)</li>
+          <li><i class="ph ph-file-text" aria-hidden="true"></i>Modulo di consenso (PDF)</li>
+          <li><i class="ph ph-table" aria-hidden="true"></i>Tabella dei codici dell'analisi tematica</li>
         </ul>
       </div>
     </section>
@@ -230,13 +212,13 @@
   </main>
 
   <footer class="footer">
-    <div class="container">
-      <p><strong>AI-C</strong> · Fondamenti di Human-Computer Interaction · Politecnico di Milano · a.a. 2026/27</p>
-      <p>Docenti: Prof.ssa Maristella Matera, Ludovica Piro · <a href="https://hintlab.polimi.it/">HINT Lab</a></p>
+    <div class="wrap">
+      <p><strong>AI-C</strong></p>
+      <p>Fondamenti di Human-Computer Interaction, Politecnico di Milano, a.a. 2026/27</p>
+      <p>Docenti: Prof.ssa Maristella Matera, Ludovica Piro. <a href="https://hintlab.polimi.it/">HINT Lab</a></p>
     </div>
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="js/main.js"></script>
+  <script src="js/main.js" defer></script>
 </body>
 </html>

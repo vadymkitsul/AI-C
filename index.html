@@ -2,218 +2,202 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI-C – Riconoscere l'AI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F5F6F3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0E1211" media="(prefers-color-scheme: dark)">
+  <title>AI-C: Riconoscere l'AI</title>
   <meta name="description" content="Progetto del corso Fondamenti di Human-Computer Interaction, Politecnico di Milano: educazione e consapevolezza per riconoscere i contenuti generati dall'AI.">
   <script>document.documentElement.classList.add('js');</script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-  <link href="css/style.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/phosphor.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="80" tabindex="0">
+<body>
+  <a class="skip-link" href="#main">Vai al contenuto</a>
 
-  <!-- ============ NAVBAR ============ -->
-  <nav id="navbar" class="navbar navbar-expand-lg fixed-top">
-    <div class="container">
-      <a class="navbar-brand" href="#top">
-        <span class="brand-mark" aria-hidden="true">AI</span>
-        <span>AI-C</span>
-      </a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Apri il menu">
-        <span class="navbar-toggler-icon"></span>
+  <!-- ============ NAVIGAZIONE ============ -->
+  <header class="site-nav" id="navbar">
+    <div class="wrap">
+      <a class="brand" href="#top">AI-C</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Apri il menu">
+        <i class="ph ph-list" aria-hidden="true"></i>
       </button>
-      <div class="collapse navbar-collapse" id="menu">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="#progetto">Progetto</a></li>
-          <li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
-          <li class="nav-item"><a class="nav-link" href="#percorso">Percorso</a></li>
-          <li class="nav-item"><a class="nav-link" href="#consegne">Consegne</a></li>
+      <nav class="nav-panel" id="menu" aria-label="Sezioni della pagina">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#progetto">Progetto</a></li>
+          <li><a class="nav-link" href="#team">Team</a></li>
+          <li><a class="nav-link" href="#percorso">Percorso</a></li>
+          <li><a class="nav-link" href="#consegne">Consegne</a></li>
         </ul>
-      </div>
-    </div>
-  </nav>
-
-  <!-- ============ HERO ============ -->
-  <header id="top" class="hero">
-    <div class="container">
-      <p class="eyebrow reveal-hero" style="--d:0s">Fondamenti di Human-Computer Interaction · Politecnico di Milano · a.a. 2026/27</p>
-      <h1 class="reveal-hero" style="--d:.1s">Riconoscere i contenuti generati dall'AI</h1>
-      <p class="lead reveal-hero" style="--d:.2s">Educazione e consapevolezza: aiutare le persone a farsi le domande giuste prima di condividere, invece di decidere al posto loro cosa è vero.</p>
-      <div class="hero-actions reveal-hero" style="--d:.3s">
-        <a href="consegna-1.html" class="btn btn-primary btn-lg">Vai alla Consegna 1</a>
-        <a href="#progetto" class="btn btn-outline-primary btn-lg">Il progetto</a>
-      </div>
-      <p class="hero-meta reveal-hero" style="--d:.4s">Tema del corso: <strong>Vivere con l'AI</strong> · Area: Informazione, disinformazione e truffe</p>
+      </nav>
     </div>
   </header>
 
-  <main>
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow" data-reveal style="--d:0s">Educazione e consapevolezza</p>
+        <h1 class="hero-title" data-reveal style="--d:.08s">Riconoscere i contenuti generati dall'AI</h1>
+        <p class="hero-lede" data-reveal style="--d:.16s">Aiutare le persone a farsi le domande giuste prima di condividere, invece di decidere al posto loro cosa è vero.</p>
+        <div class="hero-cta" data-reveal style="--d:.24s">
+          <a class="cta" href="consegna-1.html">Vai alla Consegna 1 <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <!-- MODIFICA: sostituite questo riquadro con un'immagine reale (foto e immagine generata dall'AI a confronto), es. <img src="img/hero.jpg" class="hero-frame" alt="..."> -->
+      <figure class="frame-empty hero-frame" data-reveal style="--d:.2s">
+        <i class="ph ph-images" aria-hidden="true"></i>
+        <p>Immagine da inserire: foto reale e immagine generata dall'AI a confronto.</p>
+      </figure>
+    </div>
+  </header>
+
+  <main id="main">
 
     <!-- ============ PROGETTO (Compito 0) ============ -->
     <section id="progetto" class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="tag">Compito 0</span>
-          <h2>Il progetto</h2>
-          <p class="section-intro">La proposta iniziale, revisionata in accordo con la Prof.ssa Matera per chiarire la finalità educativa ed evitare di ipotizzare soluzioni a priori.</p>
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <p class="kicker">Compito 0</p>
+          <h2 class="section-title">Il progetto</h2>
+          <p class="section-lede">La proposta iniziale, revisionata in accordo con la Prof.ssa Matera per chiarire la finalità educativa ed evitare di ipotizzare soluzioni a priori.</p>
+          <p class="meta">Tema del corso: <strong>Vivere con l'AI</strong>. Area: Informazione, disinformazione e truffe.</p>
         </div>
 
-        <div class="row g-4">
-          <div class="col-lg-6 reveal">
-            <article class="card-block h-100">
-              <div class="icon-circle"><i class="bi bi-exclamation-circle"></i></div>
-              <h3>Problema</h3>
-              <p>Oggi chiunque può creare in pochi secondi immagini, video, audio e testi realistici, che girano su social e app di messaggistica senza che si capisca da dove arrivino. I segnali che usavamo per accorgercene, come l'italiano sbagliato o le foto palesemente finte, non ci sono più.</p>
-              <p>Molte persone si sentono ancora capaci di riconoscere un contenuto falso, mentre in realtà ci azzeccano poco più che a caso: è proprio quella sicurezza a far condividere. Il contenuto arriva così a familiari e amici, che lo danno per buono perché glielo ha mandato una persona di cui si fidano.</p>
-            </article>
-          </div>
-          <div class="col-lg-6 reveal" style="--d:.1s">
-            <article class="card-block h-100">
-              <div class="icon-circle"><i class="bi bi-people"></i></div>
-              <h3>Utenti target</h3>
-              <p>Persone dai 50 anni in su che usano tutti i giorni social e messaggistica per informarsi e condividere contenuti, e che non hanno mai provato strumenti di AI generativa. L'età è un'ipotesi da verificare: quello che conta potrebbe essere non aver mai visto come questi contenuti vengono prodotti.</p>
-              <p>Consideriamo anche i <strong>figli adulti</strong>, che già oggi fanno da assistenza tecnica ai genitori e di solito sono i primi ad accorgersi quando in famiglia gira qualcosa di falso.</p>
-            </article>
-          </div>
-          <div class="col-12 reveal">
-            <article class="card-block mission">
-              <div class="icon-circle"><i class="bi bi-compass"></i></div>
-              <h3>Missione</h3>
-              <p class="mb-0">Educare le persone a riconoscere i contenuti creati con l'AI e ad avere un approccio più cauto prima di condividerli. L'obiettivo non è uno strumento che decida al posto loro cosa è vero e cosa è falso, ma aiutarle a sviluppare il proprio senso critico: capire a grandi linee come funziona l'AI, farsi le domande giuste davanti a qualcosa di sospetto, adottare abitudini semplici di verifica.</p>
-            </article>
-          </div>
+        <div class="two-up">
+          <article class="block" data-reveal>
+            <h3>Problema</h3>
+            <p>Oggi chiunque può creare in pochi secondi immagini, video, audio e testi realistici, che girano su social e app di messaggistica senza che si capisca da dove arrivino. I segnali che usavamo per accorgercene, come l'italiano sbagliato o le foto palesemente finte, non ci sono più.</p>
+            <p>Molte persone si sentono ancora capaci di riconoscere un contenuto falso, mentre in realtà ci azzeccano poco più che a caso: è proprio quella sicurezza a far condividere. Il contenuto arriva così a familiari e amici, che lo danno per buono perché glielo ha mandato una persona di cui si fidano.</p>
+          </article>
+          <article class="block" data-reveal style="--d:.08s">
+            <h3>Utenti target</h3>
+            <p>Persone dai 50 anni in su che usano tutti i giorni social e messaggistica per informarsi e condividere contenuti, e che non hanno mai provato strumenti di AI generativa. L'età è un'ipotesi da verificare: quello che conta potrebbe essere non aver mai visto come questi contenuti vengono prodotti.</p>
+            <p>Consideriamo anche i <strong>figli adulti</strong>, che già oggi fanno da assistenza tecnica ai genitori e di solito sono i primi ad accorgersi quando in famiglia gira qualcosa di falso.</p>
+          </article>
         </div>
 
-        <h3 class="sub-head reveal">Rischi e tensioni iniziali</h3>
-        <div class="row g-3 risks">
-          <div class="col-md-6 col-lg-4 reveal"><div class="risk"><span class="risk-n">1</span><p>Riconoscere un contenuto generato è difficile anche per gli esperti: uno strumento che dà giudizi sbaglierà, e sbagliare costa caro in entrambe le direzioni.</p></div></div>
-          <div class="col-md-6 col-lg-4 reveal" style="--d:.05s"><div class="risk"><span class="risk-n">2</span><p>Se lo strumento dà verdetti, la gente si fida di quelli e smette di ragionare: lo stesso problema di partenza.</p></div></div>
-          <div class="col-md-6 col-lg-4 reveal" style="--d:.1s"><div class="risk"><span class="risk-n">3</span><p>Troppi allarmi portano a non fidarsi più di niente, comprese le fonti serie.</p></div></div>
-          <div class="col-md-6 col-lg-4 reveal" style="--d:.15s"><div class="risk"><span class="risk-n">4</span><p>I segnali visivi funzionano finché i modelli non migliorano: servono strategie che non invecchiano, come verificare chi ha pubblicato per primo un contenuto.</p></div></div>
-          <div class="col-md-6 col-lg-4 reveal" style="--d:.2s"><div class="risk"><span class="risk-n">5</span><p>Se sono i figli a proporlo ai genitori rischia di sembrare un esame, e nessuno vuole essere quello messo alla prova.</p></div></div>
-          <div class="col-md-6 col-lg-4 reveal" style="--d:.25s"><div class="risk"><span class="risk-n">6</span><p>Analizzare foto e messaggi ricevuti vuol dire toccare conversazioni private e contenuti di altre persone.</p></div></div>
+        <div class="band" data-reveal>
+          <h3>Missione</h3>
+          <p>Educare le persone a riconoscere i contenuti creati con l'AI e ad avere un approccio più cauto prima di condividerli. L'obiettivo non è uno strumento che decida al posto loro cosa è vero e cosa è falso, ma aiutarle a sviluppare il proprio senso critico: capire a grandi linee come funziona l'AI, farsi le domande giuste davanti a qualcosa di sospetto, adottare abitudini semplici di verifica.</p>
         </div>
 
-        <figure class="feedback reveal">
-          <blockquote>«La nuova formulazione è ben posta e ben circostanziata. Avete messo meglio a fuoco il problema da affrontare. Ci convince molto il focus specifico su "educazione" e l'obiettivo di creare un pensiero critico.»</blockquote>
+        <h3 class="sub-title sub" data-reveal>Rischi e tensioni iniziali</h3>
+        <ul class="risks">
+          <li data-reveal><span class="n">1</span><p>Riconoscere un contenuto generato è difficile anche per gli esperti: uno strumento che dà giudizi sbaglierà, e sbagliare costa caro in entrambe le direzioni.</p></li>
+          <li data-reveal style="--d:.04s"><span class="n">2</span><p>Se lo strumento dà verdetti, la gente si fida di quelli e smette di ragionare: lo stesso problema di partenza.</p></li>
+          <li data-reveal style="--d:.08s"><span class="n">3</span><p>Troppi allarmi portano a non fidarsi più di niente, comprese le fonti serie.</p></li>
+          <li data-reveal style="--d:.12s"><span class="n">4</span><p>I segnali visivi funzionano finché i modelli non migliorano: servono strategie che non invecchiano, come verificare chi ha pubblicato per primo un contenuto.</p></li>
+          <li data-reveal style="--d:.16s"><span class="n">5</span><p>Se sono i figli a proporlo ai genitori rischia di sembrare un esame, e nessuno vuole essere quello messo alla prova.</p></li>
+          <li data-reveal style="--d:.2s"><span class="n">6</span><p>Analizzare foto e messaggi ricevuti vuol dire toccare conversazioni private e contenuti di altre persone.</p></li>
+        </ul>
+
+        <figure class="quote" data-reveal>
+          <p>«La nuova formulazione è ben posta e ben circostanziata. Avete messo meglio a fuoco il problema da affrontare. Ci convince molto il focus specifico su "educazione" e l'obiettivo di creare un pensiero critico.»</p>
           <figcaption>Feedback dei docenti sul Compito 0</figcaption>
         </figure>
       </div>
     </section>
 
     <!-- ============ TEAM ============ -->
-    <section id="team" class="section section-alt">
-      <div class="container">
-        <div class="section-head reveal">
-          <h2>Il team</h2>
-          <p class="section-intro">Il gruppo AI-C: cinque studenti del corso di Fondamenti di HCI.</p>
+    <section id="team" class="section">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <h2 class="section-title">Il team</h2>
+          <p class="section-lede">Il gruppo AI-C: cinque studenti del corso di Fondamenti di HCI.</p>
         </div>
-        <!-- MODIFICA: aggiungete sotto ogni nome un <p> con ruolo o contributo, e se volete una foto in img/ -->
-        <div class="row g-4 team">
-          <div class="col-6 col-md-4 col-lg reveal"><div class="member"><div class="avatar">DB</div><h3>Davide Belmuso</h3></div></div>
-          <div class="col-6 col-md-4 col-lg reveal" style="--d:.05s"><div class="member"><div class="avatar">VK</div><h3>Vadym Kitsul</h3></div></div>
-          <div class="col-6 col-md-4 col-lg reveal" style="--d:.1s"><div class="member"><div class="avatar">FV</div><h3>Federico Vargas</h3></div></div>
-          <div class="col-6 col-md-6 col-lg reveal" style="--d:.15s"><div class="member"><div class="avatar">AM</div><h3>Andrea Markvukaj</h3></div></div>
-          <div class="col-12 col-md-6 col-lg reveal" style="--d:.2s"><div class="member"><div class="avatar">GR</div><h3>Giorgio Rossi</h3></div></div>
-        </div>
+        <!-- MODIFICA: aggiungete sotto ogni nome un <p class="role"> con ruolo o contributo, e se volete una foto in img/ -->
+        <ul class="team">
+          <li data-reveal><span class="ini" aria-hidden="true">DB</span><h3 class="name">Davide Belmuso</h3></li>
+          <li data-reveal style="--d:.05s"><span class="ini" aria-hidden="true">VK</span><h3 class="name">Vadym Kitsul</h3></li>
+          <li data-reveal style="--d:.1s"><span class="ini" aria-hidden="true">FV</span><h3 class="name">Federico Vargas</h3></li>
+          <li data-reveal style="--d:.15s"><span class="ini" aria-hidden="true">AM</span><h3 class="name">Andrea Markvukaj</h3></li>
+          <li data-reveal style="--d:.2s"><span class="ini" aria-hidden="true">GR</span><h3 class="name">Giorgio Rossi</h3></li>
+        </ul>
       </div>
     </section>
 
     <!-- ============ PERCORSO ============ -->
     <section id="percorso" class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <h2>Il percorso</h2>
-          <p class="section-intro">Il progetto segue un processo iterativo e centrato sulle persone, in sei consegne.</p>
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <h2 class="section-title">Il percorso</h2>
+          <p class="section-lede">Il progetto segue un processo iterativo e centrato sulle persone, in sei consegne.</p>
         </div>
         <!-- MODIFICA: aggiornate lo stato (done / current / todo) a ogni consegna -->
         <ol class="timeline">
-          <li class="done reveal"><span class="t-step">0</span><div><h3>Gruppo e tema</h3><p>Proposta di problema, utenti, missione e rischi.</p><span class="status">Consegnato</span></div></li>
-          <li class="current reveal" style="--d:.05s"><span class="t-step">1</span><div><h3>Needfinding e sintesi</h3><p>Questionari, interviste, analisi tematica.</p><span class="status">In corso</span></div></li>
-          <li class="todo reveal" style="--d:.1s"><span class="t-step">2</span><div><h3>Revisione e focalizzazione</h3><p>Nuove indagini, bisogni, personas e scenari.</p><span class="status">Da fare</span></div></li>
-          <li class="todo reveal" style="--d:.15s"><span class="t-step">3</span><div><h3>Prototipo low-fidelity</h3><p>Task analysis, wireframe, primi test.</p><span class="status">Da fare</span></div></li>
-          <li class="todo reveal" style="--d:.2s"><span class="t-step">4</span><div><h3>Prototipo medium-fidelity</h3><p>Raffinamento e prototipo interattivo.</p><span class="status">Da fare</span></div></li>
-          <li class="todo reveal" style="--d:.25s"><span class="t-step">5</span><div><h3>Valutazione euristica</h3><p>Sul prototipo di un altro gruppo.</p><span class="status">Da fare</span></div></li>
-          <li class="todo reveal" style="--d:.3s"><span class="t-step">6</span><div><h3>User testing e report finale</h3><p>Test con utenti e ultime iterazioni.</p><span class="status">Da fare</span></div></li>
+          <li class="done" data-reveal><span class="t-n">0</span><div><h3 class="t-title">Gruppo e tema</h3><p class="t-desc">Proposta di problema, utenti, missione e rischi.</p></div><span class="t-status">Consegnato</span></li>
+          <li class="current" data-reveal style="--d:.05s"><span class="t-n">1</span><div><h3 class="t-title">Needfinding e sintesi</h3><p class="t-desc">Questionari, interviste, analisi tematica.</p></div><span class="t-status">In corso</span></li>
+          <li class="todo" data-reveal style="--d:.1s"><span class="t-n">2</span><div><h3 class="t-title">Revisione e focalizzazione</h3><p class="t-desc">Nuove indagini, bisogni, personas e scenari.</p></div><span class="t-status">Da fare</span></li>
+          <li class="todo" data-reveal style="--d:.15s"><span class="t-n">3</span><div><h3 class="t-title">Prototipo low-fidelity</h3><p class="t-desc">Task analysis, wireframe, primi test.</p></div><span class="t-status">Da fare</span></li>
+          <li class="todo" data-reveal style="--d:.2s"><span class="t-n">4</span><div><h3 class="t-title">Prototipo medium-fidelity</h3><p class="t-desc">Raffinamento e prototipo interattivo.</p></div><span class="t-status">Da fare</span></li>
+          <li class="todo" data-reveal style="--d:.25s"><span class="t-n">5</span><div><h3 class="t-title">Valutazione euristica</h3><p class="t-desc">Sul prototipo di un altro gruppo.</p></div><span class="t-status">Da fare</span></li>
+          <li class="todo" data-reveal style="--d:.3s"><span class="t-n">6</span><div><h3 class="t-title">User testing e report finale</h3><p class="t-desc">Test con utenti e ultime iterazioni.</p></div><span class="t-status">Da fare</span></li>
         </ol>
       </div>
     </section>
 
     <!-- ============ CONSEGNE ============ -->
-    <section id="consegne" class="section section-alt">
-      <div class="container">
-        <div class="section-head reveal">
-          <h2>Consegne</h2>
-          <p class="section-intro">Ogni consegna ha una pagina dedicata con materiali, procedure e risultati.</p>
+    <section id="consegne" class="section">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <h2 class="section-title">Consegne</h2>
+          <p class="section-lede">Ogni consegna ha una pagina dedicata con materiali, procedure e risultati.</p>
         </div>
 
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-4 reveal">
-            <a href="consegna-1.html" class="consegna-card is-live">
-              <span class="consegna-n">1</span>
-              <span class="tag tag-live">In corso</span>
+        <ul class="strip">
+          <li class="cell live" data-reveal>
+            <a class="stretch" href="consegna-1.html">
+              <span class="n">01</span>
               <h3>Needfinding e sintesi</h3>
-              <p>Questionari, interviste, analisi tematica.</p>
-              <span class="consegna-go">Apri la pagina <i class="bi bi-arrow-right"></i></span>
             </a>
-          </div>
-          <div class="col-md-6 col-lg-4 reveal" style="--d:.05s">
-            <div class="consegna-card is-soon" aria-disabled="true">
-              <span class="consegna-n">2</span>
-              <h3>Revisione e focalizzazione</h3>
-              <p>Nuove indagini, bisogni, personas e scenari.</p>
-              <span class="consegna-go">In arrivo</span>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4 reveal" style="--d:.1s">
-            <div class="consegna-card is-soon" aria-disabled="true">
-              <span class="consegna-n">3</span>
-              <h3>Prototipo low-fidelity</h3>
-              <p>Task analysis, wireframe, primi test.</p>
-              <span class="consegna-go">In arrivo</span>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4 reveal" style="--d:.15s">
-            <div class="consegna-card is-soon" aria-disabled="true">
-              <span class="consegna-n">4</span>
-              <h3>Prototipo medium-fidelity</h3>
-              <p>Raffinamento e prototipo interattivo.</p>
-              <span class="consegna-go">In arrivo</span>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4 reveal" style="--d:.2s">
-            <div class="consegna-card is-soon" aria-disabled="true">
-              <span class="consegna-n">5</span>
-              <h3>Valutazione euristica</h3>
-              <p>Sul prototipo di un altro gruppo.</p>
-              <span class="consegna-go">In arrivo</span>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4 reveal" style="--d:.25s">
-            <div class="consegna-card is-soon" aria-disabled="true">
-              <span class="consegna-n">6</span>
-              <h3>User testing e report finale</h3>
-              <p>Test con utenti e ultime iterazioni.</p>
-              <span class="consegna-go">In arrivo</span>
-            </div>
-          </div>
-        </div>
+            <p>Questionari, interviste, analisi tematica.</p>
+            <span class="s">In corso <i class="ph ph-arrow-up-right" aria-hidden="true"></i></span>
+          </li>
+          <li class="cell soon" data-reveal style="--d:.05s">
+            <span class="n">02</span>
+            <h3>Revisione e focalizzazione</h3>
+            <p>Nuove indagini, bisogni, personas e scenari.</p>
+            <span class="s">In arrivo</span>
+          </li>
+          <li class="cell soon" data-reveal style="--d:.1s">
+            <span class="n">03</span>
+            <h3>Prototipo low-fidelity</h3>
+            <p>Task analysis, wireframe, primi test.</p>
+            <span class="s">In arrivo</span>
+          </li>
+          <li class="cell soon" data-reveal style="--d:.15s">
+            <span class="n">04</span>
+            <h3>Prototipo medium-fidelity</h3>
+            <p>Raffinamento e prototipo interattivo.</p>
+            <span class="s">In arrivo</span>
+          </li>
+          <li class="cell soon" data-reveal style="--d:.2s">
+            <span class="n">05</span>
+            <h3>Valutazione euristica</h3>
+            <p>Sul prototipo di un altro gruppo.</p>
+            <span class="s">In arrivo</span>
+          </li>
+          <li class="cell soon" data-reveal style="--d:.25s">
+            <span class="n">06</span>
+            <h3>User testing e report finale</h3>
+            <p>Test con utenti e ultime iterazioni.</p>
+            <span class="s">In arrivo</span>
+          </li>
+        </ul>
       </div>
     </section>
 
   </main>
 
   <footer class="footer">
-    <div class="container">
-      <p><strong>AI-C</strong> · Fondamenti di Human-Computer Interaction · Politecnico di Milano · a.a. 2026/27</p>
-      <p>Docenti: Prof.ssa Maristella Matera, Ludovica Piro · <a href="https://hintlab.polimi.it/">HINT Lab</a></p>
+    <div class="wrap">
+      <p><strong>AI-C</strong></p>
+      <p>Fondamenti di Human-Computer Interaction, Politecnico di Milano, a.a. 2026/27</p>
+      <p>Docenti: Prof.ssa Maristella Matera, Ludovica Piro. <a href="https://hintlab.polimi.it/">HINT Lab</a></p>
     </div>
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="js/main.js"></script>
+  <script src="js/main.js" defer></script>
 </body>
 </html>
