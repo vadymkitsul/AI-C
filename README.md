@@ -44,4 +44,4 @@ Nella homepage, nella sezione "Il percorso", aggiornate lo stato di ogni consegn
 
 ## Team
 
-Davide Belmuso · Vadym Kitsul · Federico Vargas · Andrea Markvukaj · Giorgio Rossi
+Davide Belmuso · Vadym Kitsul · Federico Vargas · Marco Salinas · Andrea Markvukaj · Giorgio Monchieri

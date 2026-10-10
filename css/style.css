@@ -1,6 +1,7 @@
 /* ============================================================
    AI-C · sistema visivo
-   Un solo accento (verde petrolio), neutri freddi, nessuna ombra.
+   Palette della presentazione Canva: sfondo bianco, blu come unico accento,
+   navy per i titoli, grigi blu per il testo. Nessuna ombra.
    Raggi: pillola per i pulsanti, 12px per i riquadri, zero altrove.
    Movimento: solo transform e opacity, sempre sotto i 700ms.
    Con movimento ridotto o trasparenza ridotta il sito resta fermo e opaco.
@@ -16,13 +17,13 @@
 
 /* ---------- Token ---------- */
 :root {
-  --bg: #F5F6F3;
-  --ink: #101614;
-  --ink-2: #4A5550;
-  --line: #D8DDD8;
-  --accent: #13655E;
+  --bg: #FFFFFF;
+  --ink: #0E1B3D;
+  --ink-2: #4A5878;
+  --line: #DDE5F3;
+  --accent: #2D6BEA;
   --on-accent: #FFFFFF;
-  --accent-tint: #E3EEEB;
+  --accent-tint: #EAF1FD;
 
   --wrap: 1200px;
   --gutter: clamp(1.25rem, 4vw, 3rem);
@@ -37,23 +38,23 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0E1211;
-    --ink: #ECF1EE;
-    --ink-2: #A3ADA8;
-    --line: #29332F;
-    --accent: #5FC2B3;
-    --on-accent: #0E1211;
-    --accent-tint: #173331;
+    --bg: #0A1430;
+    --ink: #EEF3FF;
+    --ink-2: #A4B1CF;
+    --line: #1F2D55;
+    --accent: #6C9CFF;
+    --on-accent: #0A1430;
+    --accent-tint: #15264F;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #0E1211;
-  --ink: #ECF1EE;
-  --ink-2: #A3ADA8;
-  --line: #29332F;
-  --accent: #5FC2B3;
-  --on-accent: #0E1211;
-  --accent-tint: #173331;
+  --bg: #0A1430;
+  --ink: #EEF3FF;
+  --ink-2: #A4B1CF;
+  --line: #1F2D55;
+  --accent: #6C9CFF;
+  --on-accent: #0A1430;
+  --accent-tint: #15264F;
 }
 
 /* ---------- Base ---------- */
@@ -268,7 +269,7 @@ figure { margin: 0; }
 .quote figcaption { margin-top: .75rem; font-family: var(--mono); font-size: .8125rem; color: var(--ink-2); }
 
 /* Team */
-.team { list-style: none; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.team { list-style: none; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); }
 .team li { padding: 1.5rem 1rem 1.5rem 0; border-top: 1px solid var(--line); }
 .team li + li { padding-left: 1rem; border-left: 1px solid var(--line); }
 .team .ini { display: block; margin-bottom: .75rem; font-family: var(--mono); font-size: .8125rem; color: var(--accent); }
