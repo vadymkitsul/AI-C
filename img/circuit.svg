@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" fill="none" stroke="#7FD8FF" stroke-opacity="0.22" stroke-width="1.2" stroke-linejoin="round">
+  <!-- Esagoni, come i chip e i nodi delle slide -->
+  <polygon points="90,54 121.2,72 121.2,108 90,126 58.8,108 58.8,72"/>
+  <polygon points="270,174 301.2,192 301.2,228 270,246 238.8,228 238.8,192"/>
+  <polygon points="90,242 114.2,256 114.2,284 90,298 65.8,284 65.8,256"/>
+  <polygon points="270,40 287.3,50 287.3,70 270,80 252.7,70 252.7,50"/>
+  <!-- Tracce del circuito -->
+  <path d="M121.2 90 H150 V192 H238.8"/>
+  <path d="M90 126 V150 H40"/>
+  <path d="M90 242 V210 H150"/>
+  <path d="M270 80 V174"/>
+  <path d="M301.2 210 H345"/>
+  <path d="M114.2 270 H150 V300 H180"/>
+  <!-- Nodi -->
+  <g fill="#7FD8FF" fill-opacity="0.5" stroke="none">
+    <circle cx="150" cy="90" r="2.5"/>
+    <circle cx="150" cy="192" r="2.5"/>
+    <circle cx="270" cy="80" r="2.5"/>
+    <circle cx="345" cy="210" r="2.5"/>
+    <circle cx="180" cy="300" r="2.5"/>
+  </g>
+</svg>

@@ -1,24 +1,25 @@
 # AI-C · Riconoscere i contenuti generati dall'AI
 
-Progetto del corso **Fondamenti di Human-Computer Interaction** – Politecnico di Milano, a.a. 2026/27.
+Progetto del corso **Fondamenti di Human-Computer Interaction**, Politecnico di Milano, a.a. 2026/27.
 
-Sito del progetto: `https://<utente-github>.github.io/<nome-repository>/`
+Sito del progetto: `https://vadymkitsul.github.io/AI-C/`
 
 ## Struttura
 
 ```
-index.html        homepage: progetto, team, percorso e striscia delle consegne
-consegna-1.html   pagina della Consegna 1 (needfinding e sintesi)
+index.html        homepage: hero, progetto, team, percorso e consegne
 css/style.css     stile (colori e spaziature in cima al file)
 css/phosphor.css  icone Phosphor
-js/main.js        menu mobile, sezione attiva e comparsa allo scroll
+js/main.js        menu mobile e sezione attiva nella navigazione
 fonts/            font Geist e Geist Mono, icone Phosphor (file locali)
-img/              immagini da inserire (initial mapping, foto del team, grafici)
+img/              circuit.svg (motivo di sfondo) e immagini da inserire
 docs/             PDF da linkare (questionari, guide, consensi)
 ```
 
 Non serve installare nulla e non ci sono librerie esterne: font e icone sono nella cartella `fonts/`.
 Geist è distribuito con licenza SIL Open Font License, Phosphor Icons con licenza MIT.
+
+Il sito è una sola pagina: non ci sono sottopagine per le consegne. Ogni consegna ha un pulsante che rimanda alla sua presentazione su Canva.
 
 ## Come pubblicarlo con GitHub Pages
 
@@ -30,17 +31,26 @@ Geist è distribuito con licenza SIL Open Font License, Phosphor Icons con licen
 
 ## Cosa modificare
 
-Nei file HTML ogni punto da completare è segnato da un commento `<!-- MODIFICA -->`:
-membri del team (ruolo o contributo), numeri dei metodi, partecipanti, risultati, temi, bisogni, materiali.
-I valori ancora mancanti compaiono come **n.d.** (non disponibile) e vanno sostituiti.
+Nel file `index.html` ogni punto da completare è segnato da un commento `<!-- MODIFICA -->`:
+membri del team (ruolo o contributo) e stato delle consegne.
 
-Nella homepage, nella sezione "Il percorso", aggiornate lo stato di ogni consegna (`done`, `current`, `todo`).
+Nella sezione "Il percorso" aggiornate lo stato di ogni consegna (`done`, `current`, `todo`).
 
-## Aggiungere una consegna
+## Aggiungere la presentazione di una consegna
 
-1. Copiate `consegna-1.html` in `consegna-2.html` (e così via) e aggiornate titolo, intestazione e contenuti.
-2. In `index.html`, nella sezione "Consegne", sostituite la cella "In arrivo" della consegna con una cella attiva che punta alla nuova pagina (la classe `cell live`, con `stretch` sul link).
-3. Aggiornate la voce "Tutte le consegne" e lo stato nella sezione "Il percorso".
+Non si creano pagine nuove. Basta il pulsante nella sezione "Consegne":
+
+1. Nella cella della consegna, sostituite lo stato "In arrivo" con il blocco seguente:
+
+   ```html
+   <div class="cell-foot">
+     <span class="s">In corso</span>
+     <a class="cta cta-sm" href="LINK-CANVA" target="_blank" rel="noopener">Apri su Canva <i class="ph ph-arrow-up-right" aria-hidden="true"></i><span class="sr-only"> (si apre in una nuova scheda)</span></a>
+   </div>
+   ```
+
+2. Alla cella aggiungete la classe `live` (`<li class="cell live">`).
+3. Aggiornate lo stato nella sezione "Il percorso".
 
 ## Team
 
