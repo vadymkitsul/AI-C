@@ -139,8 +139,8 @@
         <!-- MODIFICA: aggiornate lo stato (done / current / todo) a ogni consegna -->
         <ol class="timeline">
           <li class="done"><span class="t-n">0</span><div><h3 class="t-title">Gruppo e tema</h3><p class="t-desc">Proposta di problema, utenti, missione e rischi.</p></div><span class="t-status">Consegnato</span></li>
-          <li class="current"><span class="t-n">1</span><div><h3 class="t-title">Needfinding e sintesi</h3><p class="t-desc">Questionari, interviste, analisi tematica.</p></div><span class="t-status">In corso</span></li>
-          <li class="todo"><span class="t-n">2</span><div><h3 class="t-title">Revisione e focalizzazione</h3><p class="t-desc">Nuove indagini, bisogni, personas e scenari.</p></div><span class="t-status">Da fare</span></li>
+          <li class="done"><span class="t-n">1</span><div><h3 class="t-title">Needfinding e sintesi</h3><p class="t-desc">Questionari, interviste, analisi tematica.</p></div><span class="t-status">Consegnata</span></li>
+          <li class="current"><span class="t-n">2</span><div><h3 class="t-title">Revisione e focalizzazione</h3><p class="t-desc">Nuove indagini, bisogni, personas e scenari.</p></div><span class="t-status">In corso</span></li>
           <li class="todo"><span class="t-n">3</span><div><h3 class="t-title">Prototipo low-fidelity</h3><p class="t-desc">Task analysis, wireframe, primi test.</p></div><span class="t-status">Da fare</span></li>
           <li class="todo"><span class="t-n">4</span><div><h3 class="t-title">Prototipo medium-fidelity</h3><p class="t-desc">Raffinamento e prototipo interattivo.</p></div><span class="t-status">Da fare</span></li>
           <li class="todo"><span class="t-n">5</span><div><h3 class="t-title">Valutazione euristica</h3><p class="t-desc">Sul prototipo di un altro gruppo.</p></div><span class="t-status">Da fare</span></li>
@@ -160,20 +160,21 @@
         <!-- Per le consegne successive: aggiungete nella cella il blocco .cell-foot con il link Canva
              (classe cta cta-sm) e lo stato "In corso"; non creiamo sottopagine. -->
         <ul class="grid-consegne">
-          <li class="cell live">
+          <li class="cell">
             <span class="n">01</span>
             <h3>Needfinding e sintesi</h3>
             <p>Questionari, interviste, analisi tematica.</p>
             <div class="cell-foot">
-              <span class="s">In corso</span>
+              <span class="s">Consegnata</span>
               <a class="cta cta-sm" href="https://canva.link/ex5j3vtuqjfnp8m" target="_blank" rel="noopener">Apri su Canva <i class="ph ph-arrow-up-right" aria-hidden="true"></i><span class="sr-only"> (si apre in una nuova scheda)</span></a>
             </div>
           </li>
-          <li class="cell">
+          <li class="cell live">
             <span class="n">02</span>
             <h3>Revisione e focalizzazione</h3>
             <p>Nuove indagini, bisogni, personas e scenari.</p>
-            <div class="cell-foot"><span class="s">In arrivo</span></div>
+            <!-- Quando la presentazione della consegna 2 è pronta, sostituite il testo "In corso" con il pulsante Canva, come nella consegna 1. -->
+            <div class="cell-foot"><span class="s">In corso</span></div>
           </li>
           <li class="cell">
             <span class="n">03</span>
