@@ -11,7 +11,8 @@
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <link rel="stylesheet" href="css/phosphor.css">
-  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/style.css?v=3">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Vai al contenuto</a>
@@ -59,6 +60,7 @@
           <clipPath id="heroEyeClip">
             <path d="M26 56 C42 80 78 80 94 56 C78 80 42 80 26 56 Z">
               <animate attributeName="d" dur="1.7s" begin="0s" fill="freeze" calcMode="spline" keyTimes="0;0.765;1" keySplines="0 0 1 1;0.45 0 0.2 1" values="M26 56 C42 32 78 32 94 56 C78 80 42 80 26 56 Z;M26 56 C42 32 78 32 94 56 C78 80 42 80 26 56 Z;M26 56 C42 80 78 80 94 56 C78 80 42 80 26 56 Z"/>
+              <animate attributeName="d" begin="2.4s" dur="6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.6;0.65;0.75;0.8;1" keySplines="0 0 1 1;0.3 0 0.2 1;0 0 1 1;0.45 0 0.2 1;0 0 1 1" values="M26 56 C42 80 78 80 94 56 C78 80 42 80 26 56 Z;M26 56 C42 80 78 80 94 56 C78 80 42 80 26 56 Z;M26 56 C42 32 78 32 94 56 C78 80 42 80 26 56 Z;M26 56 C42 32 78 32 94 56 C78 80 42 80 26 56 Z;M26 56 C42 80 78 80 94 56 C78 80 42 80 26 56 Z;M26 56 C42 80 78 80 94 56 C78 80 42 80 26 56 Z"/>
             </path>
           </clipPath>
         </defs>
@@ -67,6 +69,7 @@
           0–1,3 s  occhio aperto, l'iride guarda a sinistra e a destra
           1,3–1,7 s  la palpebra scende e le ciglia passano da sopra a sotto
           1,7–2,4 s  la stellina fa il pop con una piccola raggiera
+          poi, ogni 6 s  l'occhio si apre un attimo e la stellina brilla
         -->
         <!-- Iride e pupilla, ritagliate dentro l'occhio -->
         <g clip-path="url(#heroEyeClip)">
@@ -82,9 +85,11 @@
         <!-- Palpebra superiore con le ciglia: da aperta scende fino a chiudere l'occhio -->
         <path d="M26 56 C42 80 78 80 94 56" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round">
           <animate attributeName="d" dur="1.7s" begin="0s" fill="freeze" calcMode="spline" keyTimes="0;0.765;1" keySplines="0 0 1 1;0.45 0 0.2 1" values="M26 56 C42 32 78 32 94 56;M26 56 C42 32 78 32 94 56;M26 56 C42 80 78 80 94 56"/>
+              <animate attributeName="d" begin="2.4s" dur="6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.6;0.65;0.75;0.8;1" keySplines="0 0 1 1;0.3 0 0.2 1;0 0 1 1;0.45 0 0.2 1;0 0 1 1" values="M26 56 C42 80 78 80 94 56;M26 56 C42 80 78 80 94 56;M26 56 C42 32 78 32 94 56;M26 56 C42 32 78 32 94 56;M26 56 C42 80 78 80 94 56;M26 56 C42 80 78 80 94 56"/>
         </path>
         <path d="M41.1 69.5 L35 80.5 M60 74 L60 87 M78.9 69.5 L85 80.5" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round">
           <animate attributeName="d" dur="1.7s" begin="0s" fill="freeze" calcMode="spline" keyTimes="0;0.765;1" keySplines="0 0 1 1;0.45 0 0.2 1" values="M41.1 42.5 L35 31.5 M60 38 L60 25 M78.9 42.5 L85 31.5;M41.1 42.5 L35 31.5 M60 38 L60 25 M78.9 42.5 L85 31.5;M41.1 69.5 L35 80.5 M60 74 L60 87 M78.9 69.5 L85 80.5"/>
+              <animate attributeName="d" begin="2.4s" dur="6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.6;0.65;0.75;0.8;1" keySplines="0 0 1 1;0.3 0 0.2 1;0 0 1 1;0.45 0 0.2 1;0 0 1 1" values="M41.1 69.5 L35 80.5 M60 74 L60 87 M78.9 69.5 L85 80.5;M41.1 69.5 L35 80.5 M60 74 L60 87 M78.9 69.5 L85 80.5;M41.1 42.5 L35 31.5 M60 38 L60 25 M78.9 42.5 L85 31.5;M41.1 42.5 L35 31.5 M60 38 L60 25 M78.9 42.5 L85 31.5;M41.1 69.5 L35 80.5 M60 74 L60 87 M78.9 69.5 L85 80.5;M41.1 69.5 L35 80.5 M60 74 L60 87 M78.9 69.5 L85 80.5"/>
         </path>
         <!-- Stellina: raggiera e pop (centro in 90,31) -->
         <g transform="translate(90 31)">
@@ -95,6 +100,7 @@
           </g>
           <g>
             <animateTransform attributeName="transform" type="scale" dur="2.4s" begin="0s" fill="freeze" calcMode="spline" keyTimes="0;0.708;0.8;0.875;0.94;1" keySplines="0 0 1 1;0.2 0 0.3 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1" values="0;0;1.5;0.85;1.08;1"/>
+            <animateTransform attributeName="transform" type="scale" begin="2.4s" dur="6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.8;0.86;0.93;1" keySplines="0 0 1 1;0.2 0 0.3 1;0.4 0 0.6 1;0.4 0 0.6 1" values="1;1;1.35;0.92;1"/>
             <animateTransform attributeName="transform" type="rotate" additive="sum" dur="2.4s" begin="0s" fill="freeze" calcMode="spline" keyTimes="0;0.708;0.875;1" keySplines="0 0 1 1;0.2 0 0.3 1;0 0 1 1" values="-90;-90;0;0"/>
             <path d="M0 -11 C1.6 -3.4 3.4 -1.6 11 0 C3.4 1.6 1.6 3.4 0 11 C-1.6 3.4 -3.4 1.6 -11 0 C-3.4 -1.6 -1.6 -3.4 0 -11 Z" fill="url(#heroStar)"/>
           </g>
@@ -110,7 +116,7 @@
       <div class="wrap">
         <div class="section-head">
           <h2 class="section-title">Il progetto</h2>
-          <p class="section-lede">Oggi chiunque può creare in pochi secondi immagini, video, audio e testi realistici, che circolano su social e app di messaggistica senza che si capisca da dove arrivino. Molte persone si sentono capaci di riconoscerli, ma indovinano poco più che a caso: proprio quella sicurezza spinge a condividere.</p>
+          <p class="section-lede">Oggi chiunque può creare in pochi secondi immagini, video, audio e testi realistici, che circolano su social e app di messaggistica senza che si capisca da dove arrivino. Molte persone si sentono capaci di riconoscerli, ma <mark class="hl">indovinano poco più che a caso</mark>: proprio quella sicurezza spinge a condividere.</p>
           <ul class="tags">
             <li>Tema del corso: Vivere con l'AI</li>
             <li>Area: Informazione, disinformazione e truffe</li>
@@ -147,12 +153,12 @@
         </div>
         <!-- MODIFICA: sotto ogni nome potete aggiungere un <p class="role"> con ruolo o contributo. -->
         <ul class="team">
-          <li><img class="team-photo" src="img/team/davide-belmuso-card.jpg" width="605" height="377" loading="lazy" alt="Davide Belmuso, foto del team"><h3 class="name sr-only">Davide Belmuso</h3></li>
-          <li><img class="team-photo" src="img/team/vadym-kitsul-card.jpg" width="605" height="377" loading="lazy" alt="Vadym Kitsul, foto del team"><h3 class="name sr-only">Vadym Kitsul</h3></li>
-          <li><img class="team-photo" src="img/team/federico-vargas-card.jpg" width="605" height="377" loading="lazy" alt="Federico Vargas, foto del team"><h3 class="name sr-only">Federico Vargas</h3></li>
-          <li><img class="team-photo" src="img/team/marco-salinas-card.jpg" width="605" height="377" loading="lazy" alt="Marco Salinas, foto del team"><h3 class="name sr-only">Marco Salinas</h3></li>
-          <li><img class="team-photo" src="img/team/andrea-markvukaj-card.jpg" width="605" height="377" loading="lazy" alt="Andrea Markvukaj, foto del team"><h3 class="name sr-only">Andrea Markvukaj</h3></li>
-          <li><img class="team-photo" src="img/team/giorgio-monchieri-card.jpg" width="605" height="377" loading="lazy" alt="Giorgio Monchieri, foto del team"><h3 class="name sr-only">Giorgio Monchieri</h3></li>
+          <li><img class="team-photo" src="img/team/davide-belmuso-card.jpg" width="605" height="377" loading="lazy" alt="Davide Belmuso, foto del team"><span class="verified" aria-hidden="true"><i class="ph ph-seal-check"></i>Foto reale</span><h3 class="name sr-only">Davide Belmuso</h3></li>
+          <li><img class="team-photo" src="img/team/vadym-kitsul-card.jpg" width="605" height="377" loading="lazy" alt="Vadym Kitsul, foto del team"><span class="verified" aria-hidden="true"><i class="ph ph-seal-check"></i>Foto reale</span><h3 class="name sr-only">Vadym Kitsul</h3></li>
+          <li><img class="team-photo" src="img/team/federico-vargas-card.jpg" width="605" height="377" loading="lazy" alt="Federico Vargas, foto del team"><span class="verified" aria-hidden="true"><i class="ph ph-seal-check"></i>Foto reale</span><h3 class="name sr-only">Federico Vargas</h3></li>
+          <li><img class="team-photo" src="img/team/marco-salinas-card.jpg" width="605" height="377" loading="lazy" alt="Marco Salinas, foto del team"><span class="verified" aria-hidden="true"><i class="ph ph-seal-check"></i>Foto reale</span><h3 class="name sr-only">Marco Salinas</h3></li>
+          <li><img class="team-photo" src="img/team/andrea-markvukaj-card.jpg" width="605" height="377" loading="lazy" alt="Andrea Markvukaj, foto del team"><span class="verified" aria-hidden="true"><i class="ph ph-seal-check"></i>Foto reale</span><h3 class="name sr-only">Andrea Markvukaj</h3></li>
+          <li><img class="team-photo" src="img/team/giorgio-monchieri-card.jpg" width="605" height="377" loading="lazy" alt="Giorgio Monchieri, foto del team"><span class="verified" aria-hidden="true"><i class="ph ph-seal-check"></i>Foto reale</span><h3 class="name sr-only">Giorgio Monchieri</h3></li>
         </ul>
       </div>
     </section>
@@ -169,7 +175,7 @@
           <li class="done"><span class="t-n">0</span><div><h3 class="t-title">Gruppo e tema</h3><p class="t-desc">Proposta di problema, utenti, missione e rischi.</p></div><span class="t-status">Consegnato</span></li>
           <li class="done"><span class="t-n">1</span><div><h3 class="t-title">Needfinding e sintesi</h3><p class="t-desc">Questionari, interviste, analisi tematica.</p></div><span class="t-status">Consegnata</span></li>
           <li class="done"><span class="t-n">2</span><div><h3 class="t-title">Revisione e focalizzazione</h3><p class="t-desc">Nuove indagini, bisogni, personas e scenari.</p></div><span class="t-status">Consegnata</span></li>
-          <li class="current"><span class="t-n">3</span><div><h3 class="t-title">Prototipo low-fidelity</h3><p class="t-desc">Task analysis, wireframe, primi test.</p></div><span class="t-status">In corso</span></li>
+          <li class="current"><span class="t-n">3</span><div><h3 class="t-title">Prototipo low-fidelity</h3><p class="t-desc">Task analysis, wireframe, primi test.</p></div><span class="t-status"><svg class="eye-mini" viewBox="0 0 24 16" aria-hidden="true" focusable="false"><path d="M2 8C6 2.5 18 2.5 22 8C18 13.5 6 13.5 2 8Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="8" r="2.8" fill="currentColor"/></svg>In corso</span></li>
           <li class="todo"><span class="t-n">4</span><div><h3 class="t-title">Prototipo medium-fidelity</h3><p class="t-desc">Raffinamento e prototipo interattivo.</p></div><span class="t-status">Da fare</span></li>
           <li class="todo"><span class="t-n">5</span><div><h3 class="t-title">Valutazione euristica</h3><p class="t-desc">Sul prototipo di un altro gruppo.</p></div><span class="t-status">Da fare</span></li>
           <li class="todo"><span class="t-n">6</span><div><h3 class="t-title">User testing e report finale</h3><p class="t-desc">Test con utenti e ultime iterazioni.</p></div><span class="t-status">Da fare</span></li>
@@ -211,7 +217,7 @@
             <h3>Prototipo low-fidelity</h3>
             <p>Task analysis, wireframe, primi test.</p>
             <!-- Quando la presentazione della consegna 3 è pronta, sostituite il testo "In corso" con il pulsante Canva, come nelle consegne 1 e 2. -->
-            <div class="cell-foot"><span class="s">In corso</span></div>
+            <div class="cell-foot"><span class="s"><svg class="eye-mini" viewBox="0 0 24 16" aria-hidden="true" focusable="false"><path d="M2 8C6 2.5 18 2.5 22 8C18 13.5 6 13.5 2 8Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="8" r="2.8" fill="currentColor"/></svg>In corso</span></div>
           </li>
           <li class="cell">
             <span class="n">04</span>
