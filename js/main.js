@@ -28,9 +28,9 @@
   });
 
   // ---- Logo dell'hero: con "riduci movimento" resta lo stato finale (occhio chiuso) ----
-  var heroLid = document.getElementById('hero-lid');
-  if (heroLid && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    heroLid.querySelectorAll('animate').forEach(function (a) { a.remove(); });
+  var heroMark = document.querySelector('.hero-mark');
+  if (heroMark && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    heroMark.querySelectorAll('animate, animateTransform').forEach(function (a) { a.remove(); });
   }
 
   // ---- Sezione attiva nella navigazione ----

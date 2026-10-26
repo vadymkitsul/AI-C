@@ -240,7 +240,7 @@ ul, ol, dl, dd { margin: 0; padding: 0; }
 }
 .hero-cta { margin-top: 2.25rem; }
 
-/* Logo animato: l'occhio si chiude (SMIL sulla palpebra), poi la stellina compare con un pop */
+/* Logo animato: l'animazione è dentro l'SVG (index.html), qui solo dimensioni e alone */
 .hero-mark {
   display: block;
   justify-self: end;
@@ -249,15 +249,6 @@ ul, ol, dl, dd { margin: 0; padding: 0; }
   height: auto;
   overflow: visible;
   filter: drop-shadow(0 0 48px rgb(63 208 232 / .35));
-}
-.hero-star {
-  transform-box: fill-box;
-  transform-origin: 50% 50%;
-  animation: star-pop .8s cubic-bezier(.34, 1.56, .64, 1) 1.05s both;
-}
-@keyframes star-pop {
-  from { opacity: 0; transform: scale(0) rotate(-40deg); }
-  to { opacity: 1; transform: none; }
 }
 
 /* ---------- Sezioni ---------- */
