@@ -12,7 +12,7 @@ css/style.css     stile (colori e spaziature in cima al file)
 css/phosphor.css  icone Phosphor
 js/main.js        menu mobile e sezione attiva nella navigazione
 fonts/            font Geist e Geist Mono, icone Phosphor (file locali)
-img/              circuit.svg (motivo di sfondo) e immagini da inserire
+img/              blink-logo-white.svg (logo), circuit.svg (motivo di sfondo), favicon, team e immagini da inserire
 docs/             PDF da linkare (questionari, guide, consensi)
 ```
 
