@@ -27,6 +27,12 @@
     if (e.key === 'Escape') setMenu(false);
   });
 
+  // ---- Logo dell'hero: con "riduci movimento" resta lo stato finale (occhio chiuso) ----
+  var heroLid = document.getElementById('hero-lid');
+  if (heroLid && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    heroLid.querySelectorAll('animate').forEach(function (a) { a.remove(); });
+  }
+
   // ---- Sezione attiva nella navigazione ----
   var linksById = {};
   if (panel) {

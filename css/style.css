@@ -1,9 +1,9 @@
 /* ============================================================
    AI-C · sistema visivo
    Blu come accento unico, navy per l'hero e i titoli, grigi blu per il testo.
-   Motivo grafico: circuiti ed esagoni (img/circuit.svg) e un chip, ripresi dalle slide.
+   Motivo grafico: circuiti ed esagoni (img/circuit.svg) e il logo Blink, ripresi dalle slide.
    Raggi: pillola per i pulsanti, 12px per i riquadri.
-   Movimento: un solo ingresso nell'hero, solo transform e opacity.
+   Movimento: un solo ingresso nell'hero (l'occhio si chiude, la stellina compare).
    Con movimento ridotto il sito resta fermo e completo.
    Nessuna libreria esterna: font in fonts/, icone in css/phosphor.css.
    ============================================================ */
@@ -240,71 +240,24 @@ ul, ol, dl, dd { margin: 0; padding: 0; }
 }
 .hero-cta { margin-top: 2.25rem; }
 
-/* Chip e tracce */
-.chip-stage {
-  position: relative;
+/* Logo animato: l'occhio si chiude (SMIL sulla palpebra), poi la stellina compare con un pop */
+.hero-mark {
+  display: block;
   justify-self: end;
   width: 100%;
-  max-width: 560px;
-  aspect-ratio: 520 / 440;
+  max-width: 380px;
+  height: auto;
+  overflow: visible;
+  filter: drop-shadow(0 0 48px rgb(63 208 232 / .35));
 }
-.traces { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
-.traces path {
-  fill: none;
-  stroke: var(--trace);
-  stroke-width: 1.5;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-opacity: .8;
-  stroke-dasharray: 1;
-  animation: draw 1.2s var(--ease-out) both;
-  animation-delay: var(--d, 0s);
+.hero-star {
+  transform-box: fill-box;
+  transform-origin: 50% 50%;
+  animation: star-pop .8s cubic-bezier(.34, 1.56, .64, 1) 1.05s both;
 }
-.traces circle {
-  fill: var(--trace);
-  animation: fade-in .5s ease both;
-  animation-delay: calc(var(--d, 0s) + .9s);
-}
-@keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
-@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
-
-.chip {
-  position: absolute; left: 50%; top: 50%;
-  width: 38.5%; aspect-ratio: 1;
-  transform: translate(-50%, -50%);
-  display: grid; place-items: center;
-  border-radius: 18px;
-  background: linear-gradient(150deg, #3D7BFF 0%, #1F4CC4 55%, #12307F 100%);
-  box-shadow: inset 0 0 0 1px rgb(127 216 255 / .6), 0 0 70px rgb(63 208 232 / .35);
-  animation: chip-in .9s var(--ease-out) .25s both;
-}
-.chip::after {
-  content: "";
-  position: absolute; inset: 18%;
-  border: 1px solid rgb(127 216 255 / .45);
-  border-radius: 10px;
-}
-.chip-label {
-  position: relative;
-  font-size: clamp(2.5rem, 5.5vw, 4.25rem);
-  font-weight: 600;
-  letter-spacing: -0.05em;
-  color: #FFFFFF;
-}
-/* Piedini del chip: strisce tratteggiate sui quattro lati, fuori dal corpo */
-.chip-pins {
-  position: absolute; inset: -14px;
-  pointer-events: none;
-  background:
-    repeating-linear-gradient(90deg, var(--trace) 0 5px, transparent 5px 20px) center top / calc(100% - 28px) 14px no-repeat,
-    repeating-linear-gradient(90deg, var(--trace) 0 5px, transparent 5px 20px) center bottom / calc(100% - 28px) 14px no-repeat,
-    repeating-linear-gradient(0deg, var(--trace) 0 5px, transparent 5px 20px) left center / 14px calc(100% - 28px) no-repeat,
-    repeating-linear-gradient(0deg, var(--trace) 0 5px, transparent 5px 20px) right center / 14px calc(100% - 28px) no-repeat;
-  opacity: .85;
-}
-@keyframes chip-in {
-  from { opacity: 0; transform: translate(-50%, -46%); }
-  to { opacity: 1; transform: translate(-50%, -50%); }
+@keyframes star-pop {
+  from { opacity: 0; transform: scale(0) rotate(-40deg); }
+  to { opacity: 1; transform: none; }
 }
 
 /* ---------- Sezioni ---------- */
@@ -423,7 +376,7 @@ ul, ol, dl, dd { margin: 0; padding: 0; }
 @media (max-width: 960px) {
   .hero { min-height: auto; }
   .hero-grid { grid-template-columns: 1fr; }
-  .chip-stage { justify-self: start; max-width: 440px; }
+  .hero-mark { justify-self: start; max-width: 300px; }
 }
 @media (max-width: 720px) {
   .facts > div { grid-template-columns: 1fr; gap: .25rem; }

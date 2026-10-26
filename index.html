@@ -46,32 +46,25 @@
         </div>
       </div>
 
-      <!-- Grafica decorativa a chip. Per usare una foto reale, sostituite questo blocco con:
+      <!-- Logo Blink animato: l'occhio si chiude e la stellina compare. Decorativo, quindi nascosto agli screen reader.
+           Per usare una foto reale, sostituite questo blocco con:
            <img class="hero-media" src="img/hero.jpg" alt="Foto reale e immagine generata dall'AI a confronto"> -->
-      <div class="chip-stage" aria-hidden="true">
-        <svg class="traces" viewBox="0 0 520 440" focusable="false">
-          <path pathLength="1" style="--d:.3s" d="M160 170 H110 L90 150 H40"/>
-          <path pathLength="1" style="--d:.4s" d="M160 270 H100 L80 290 H30"/>
-          <path pathLength="1" style="--d:.5s" d="M220 120 V60 L240 40 H300"/>
-          <path pathLength="1" style="--d:.55s" d="M300 120 V90 L330 60 H420"/>
-          <path pathLength="1" style="--d:.6s" d="M360 200 H400 L420 220 H500"/>
-          <path pathLength="1" style="--d:.65s" d="M360 290 H410 V340 H470"/>
-          <path pathLength="1" style="--d:.7s" d="M200 320 V380 L180 400 H110"/>
-          <path pathLength="1" style="--d:.75s" d="M260 320 V392 L276 408 H340"/>
-          <circle cx="40" cy="150" r="4" style="--d:.3s"/>
-          <circle cx="30" cy="290" r="4" style="--d:.4s"/>
-          <circle cx="300" cy="40" r="4" style="--d:.5s"/>
-          <circle cx="420" cy="60" r="4" style="--d:.55s"/>
-          <circle cx="500" cy="220" r="4" style="--d:.6s"/>
-          <circle cx="470" cy="340" r="4" style="--d:.65s"/>
-          <circle cx="110" cy="400" r="4" style="--d:.7s"/>
-          <circle cx="340" cy="408" r="4" style="--d:.75s"/>
-        </svg>
-        <div class="chip">
-          <span class="chip-pins"></span>
-          <span class="chip-label">AI</span>
-        </div>
-      </div>
+      <svg class="hero-mark" viewBox="16 12 92 84" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="heroStar" x1="0" y1="0" x2="0.7" y2="1">
+            <stop offset="0" stop-color="#1fe3ea"/>
+            <stop offset="1" stop-color="#a259ff"/>
+          </linearGradient>
+        </defs>
+        <!-- Ciglia e linea inferiore dell'occhio: restano in ogni momento -->
+        <path d="M26 56 C42 80 78 80 94 56" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+        <path d="M41.1 69.5 L35 80.5 M60 74 L60 87 M78.9 69.5 L85 80.5" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+        <!-- Palpebra: parte aperta, poi scende fino a chiudere l'occhio (stato finale = logo) -->
+        <path id="hero-lid" d="M26 56 C42 80 78 80 94 56" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round">
+          <animate attributeName="d" dur="1s" begin="0s" keyTimes="0;0.4;1" calcMode="spline" keySplines="0 0 1 1;0.45 0 0.2 1" values="M26 56 C42 32 78 32 94 56;M26 56 C42 32 78 32 94 56;M26 56 C42 80 78 80 94 56" fill="freeze"/>
+        </path>
+        <path class="hero-star" d="M90 20 C91.6 27.6 93.4 29.4 101 31 C93.4 32.6 91.6 34.4 90 42 C88.4 34.4 86.6 32.6 79 31 C86.6 29.4 88.4 27.6 90 20 Z" fill="url(#heroStar)"/>
+      </svg>
     </div>
   </header>
 
