@@ -58,3 +58,8 @@ Ogni consegna ha la sua presentazione su Canva, raggiungibile dal [sito del prog
 ## Team
 
 Davide Belmuso · Vadym Kitsul · Federico Vargas · Marco Salinas · Andrea Markvukaj · Giorgio Monchieri
+
+---
+
+<sub><b>AI-C</b> · Fondamenti di Human-Computer Interaction, Politecnico di Milano, a.a. 2026/27<br>
+Docenti: Prof.ssa Maristella Matera, Ludovica Piro · <a href="https://hintlab.polimi.it/">HINT Lab</a></sub>
