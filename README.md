@@ -58,35 +58,3 @@ Ogni consegna ha la sua presentazione su Canva, raggiungibile dal [sito del prog
 ## Team
 
 Davide Belmuso · Vadym Kitsul · Federico Vargas · Marco Salinas · Andrea Markvukaj · Giorgio Monchieri
-
-<details>
-<summary><b>Per il gruppo: come aggiornare il sito</b></summary>
-
-<br>
-
-Il sito è una sola pagina statica, pubblicata con GitHub Pages dal branch `main`. Non serve installare nulla: font e icone sono nella cartella `fonts/`.
-
-```
-index.html        homepage: hero, progetto, team, percorso e consegne
-css/style.css     stile (colori e spaziature in cima al file)
-css/phosphor.css  icone Phosphor
-js/main.js        menu mobile e sezione attiva nella navigazione
-fonts/            font Geist e Geist Mono, icone Phosphor
-img/              logo, motivo di sfondo, favicon, foto del team
-docs/             PDF linkati dal sito (readME per i valutatori)
-```
-
-**Aggiungere la presentazione di una consegna.** Nella cella della sezione "Consegne" sostituite lo stato con questo blocco, aggiungete alla cella la classe `live` e aggiornate lo stato nella sezione "Il percorso" (`done`, `current`, `todo`):
-
-```html
-<div class="cell-foot">
-  <span class="s">In corso</span>
-  <a class="cta cta-sm" href="LINK-CANVA" target="_blank" rel="noopener">Apri su Canva <i class="ph ph-arrow-up-right" aria-hidden="true"></i><span class="sr-only"> (si apre in una nuova scheda)</span></a>
-</div>
-```
-
-**Aggiornare il readME per i valutatori.** Sostituite `docs/Blink-readME-valutatori.pdf` con un file con lo stesso nome: i link restano validi.
-
-Geist è distribuito con licenza SIL Open Font License, Phosphor Icons con licenza MIT.
-
-</details>
